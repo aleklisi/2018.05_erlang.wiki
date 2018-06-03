@@ -18,7 +18,7 @@ Humidity is int between 0 and 100 (expressed in percent)
 # website
 ## API:
 ###		get_web_address/0
-			returns address of website that displays result graph
+			returns address of website that displays result plot
 ## Additional Requirements:
 	Sets website with graph of measurements in time
 
