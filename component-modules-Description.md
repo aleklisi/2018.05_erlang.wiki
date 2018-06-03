@@ -1,5 +1,4 @@
-# Module:
-	database
+# database
 ## API:
 ###        init/0,            
 			initializes Database
@@ -16,36 +15,31 @@ in all cases Year, Month, Day, Hour, Minute, Second are integers
 Temperature is int greater than -274
 Humidity is int between 0 and 100 (expressed in percent)
 
-# Module:
-	website
+# website
 ## API:
 ###		get_web_address/0
 			returns address of website that displays result graph
 ## Additional Requirements:
 	Sets website with graph of measurements in time
 
-# Module:
-	measure_temperature
+# measure_temperature
 ## API:
 ### get_temperature/0
 		gets temperature from sensor, if needed recalculates it to Celcius
 
-# Module:
-	measure_humidity
+# measure_humidity
 ## API:
 ### get_humidity/0
 		gets humidity from sensor, if needed recalculates it to percent (%) value
 
-# Module:
-	notifier
+# notifier
 ## API:
 ### notify/2
 			sends notification where takes following arguments:
 				notification message is string or binary
 				notification type is an atom
 
-# Module:
-	logics
+# logics
 ## API:
 ### init/0
 			starts logics module that will monitor new measurements and check for notification condition,
